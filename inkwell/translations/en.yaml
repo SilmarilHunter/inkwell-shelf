@@ -1,0 +1,6 @@
+configuration:
+  one_time_code:
+    name: One-time code
+    description: >-
+      Make up a code of at least 8 characters, save, then restart Inkwell. Type the same code in Inkwell within 30 minutes to set up Face ID.
+      It works once. You can clear it afterwards.
