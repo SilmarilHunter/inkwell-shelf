@@ -1,5 +1,5 @@
 name: Inkwell
-version: "0.3.1"
+version: "0.4.0"
 slug: inkwell
 description: Private notes and to-dos
 image: ghcr.io/silmarilhunter/inkwell
