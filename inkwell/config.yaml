@@ -1,5 +1,5 @@
 name: Inkwell
-version: "0.10.0"
+version: "0.11.1"
 slug: inkwell
 description: Private notes and to-dos
 image: ghcr.io/silmarilhunter/inkwell
@@ -16,6 +16,9 @@ map:
   - type: app_config
     read_only: false
     path: /config
+  # Only for the locked copy on your own network storage, if you switch it on in Inkwell. Home Assistant shows that storage here.
+  - type: share
+    read_only: false
 options: {}
 schema:
   one_time_code: str?
