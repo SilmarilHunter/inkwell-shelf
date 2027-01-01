@@ -1,5 +1,5 @@
 name: Inkwell
-version: "0.11.2"
+version: "0.12.1"
 slug: inkwell
 description: Private notes and to-dos
 image: ghcr.io/silmarilhunter/inkwell
@@ -19,6 +19,10 @@ map:
   # Only for the locked copy on your own network storage, if you switch it on in Inkwell. Home Assistant shows that storage here.
   - type: share
     read_only: false
+# Lets Inkwell put a wall around Cloudflare's program, which is used only if you switch on the website for a laptop.
+# It covers Inkwell's own network and nothing else, and is given up as soon as the wall is there.
+privileged:
+  - NET_ADMIN
 options: {}
 schema:
   one_time_code: str?
